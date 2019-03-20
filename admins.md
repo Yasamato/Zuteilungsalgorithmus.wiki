@@ -1,6 +1,8 @@
 # Bedienungsanleitung für Admins
 
 * [Konfiguration](admins#konfiguration)
+  * [Allgemeine Einstellungen](admins#allgemeine-einstellungen)
+  * [Projekt-Einstellungen](admins#projekt-einstellungen)
 
 ## Konfiguration
 ### Allgemeine Einstellungen
